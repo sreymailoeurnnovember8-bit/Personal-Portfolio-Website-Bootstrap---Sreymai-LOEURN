@@ -8,13 +8,14 @@
     <link rel="stylesheet" href="css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 
 </head>
 
-<body>
+<body class="bg-primary-subtle">
+
     <!-- 1./ Navbar -->
-    <nav class="navbar navbar-expand-lg col-12 col-3 bg-secondary bg-gradient py-4 px-5">
+    <nav class="navbar navbar-expand-lg col-12 col-3 bg-primary bg-gradient py-4 px-5">
         <div class="container-fluid">
             <img src="images/portfolio-1.png" alt="" class="image-icon rounded-circle w-10">
             <a class="navbar-brand fw-bold text-white ps-3" href="#">
@@ -27,9 +28,7 @@
 
             <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
                 <ul class="navbar-nav">
-                    <!-- <li class="nav-item">
-                        <a class="nav-link active" href="#home">My Information</a>
-                    </li> -->
+
                     <li class="nav-item">
                         <a class="nav-link active fw-bold text-white" href="#about">About Me</a>
                     </li>
@@ -40,10 +39,10 @@
                         <a class="nav-link fw-bold text-white" href="#projects">My Projects</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link fw-bold text-white" href="education">Education Background</a>
+                        <a class="nav-link fw-bold text-white" href="#education">Education</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link fw-bold text-white" href="contact">Contact</a>
+                        <a class="nav-link fw-bold text-white" href="#contact">Contact</a>
                     </li>
                 </ul>
 
@@ -51,72 +50,366 @@
 
         </div>
     </nav>
+
+
+    <div class="container-fluid p-5">
+        <div class="container justify-content-start px-5 shadow-lg bg-primary-subtle py-5 bg-gradient rounded-3">
+            <h5 class="text">Hi, I'm</h5>
+            <h1 class="text-start fw-bold">Sreymai LOEURN</h1>
+            <h2 class="text">Web Developer Student</h2>
+            <p class="text">My name is Sreymai Loeurn.
+                 I am interested in web development and technology, 
+                 with a strong passion for learning how websites and 
+                 digital products are designed and developed. I enjoy 
+                 building projects using HTML, CSS, JavaScript, Python, 
+                 APIs, and databases. My goal is to continue improving my 
+                 technical and creative skills and create useful digital 
+                 experiences for users.
+                </p>
+           
+        </div>
+
+    </div>
     <!-- 1./ My Information -->
-    <section class="container py-5">
-        <!-- <div class="row row-cols-1 row-cols-md-2 g-4">
-            <div class="col">
-                <div class="card">
-                    <div class="container w-50 p-4">
-                        <img src="images/profile-2.png" class="card-img-top" alt="...">
+
+    <section class="container bg-primary-subtle py-5 bg-gradient" id="about">
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="row g-0 bg-primary bg-gradient rounded-3 h-100">
+                        <div class="col-md-6">
+                            <img src="images/profile-2.png" class="img-fluid rounded-start h-100"
+                                style="object-fit: cover;" alt="...">
+                        </div>
+                        <div class="col-md-6 py-5">
+                            <div class="card-body text-white py-5">
+                                <h6 class="card-title text-center"> Hi, My name is
+                                </h6>
+                                <h2 class="card-title text-center card-name">Sreymai</h2>
+                                <p class="card-text text-center">I am passionate about web
+                                    development and technology. I enjoy creating
+                                    useful, responsive, and user-friendly websites
+                                    while continuously improving my programming and
+                                    design skills.</p>
+
+                            </div>
+                        </div>
                     </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100">
                     <div class="card-body">
-                        <h1 class="card-title">Sreymai LOEURN</h1>
-                        <h5>Web Developer</h5>
-                        <hr>
-
-                        <p>JOB</p>
-                        <h3>Web Developer</h3>
-                        <hr>
-
-                        <p>POSITION</p>
-                        <h3>Junior Web Developer / Web Development Student</h3>
-
-                        <hr>
-                        <P>FIELD</P>
-                        <h3>Web Development & Technology</h3>
-
-
-                         <p class="card-text">My name is Sreymai Loeurn. I am interested 
-                            in web development and technology, with a strong passion for
-                             learning how websites and digital products are designed and 
-                             developed. I enjoy building projects using HTML, CSS, JavaScript, 
-                             Python, APIs, and databases. My goal is to continue improving my 
-                             technical and creative skills and create useful digital experiences 
-                             for users.</p> -->
-    
-
-        <div class="card mb-3" style="max-width: 540px;">
-            <div class="row g-0 bg-secondary">
-                <div class="col-md-4">
-                    <img src="images/profile-2.png" class="img-fluid rounded-start" alt="...">
-                </div>
-                <div class="col-md-8">
-                    <div class="card-body text-white">
-                        <h6 class="card-title text-center"> Hi, My name is
-                        </h6>
-                        <h2 class="card-title text-center">Sreymai</h2>
-                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
-                            additional content. This content is a little bit longer.</p>
-                        
+                        <h5 class="card-title fw-bold fs-3 text-center text-primary mb-3">Personal Information</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-person-fill text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted  d-block">Name</small>
+                                    <span class="fw-semibold">Sreymai Loeurn</span>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-emoji-smile-fill text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Nickname</small>
+                                    <span class="fw-semibold">Mai</span>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-code-slash text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Role</small>
+                                    <span class="fw-semibold">Web Developer Student</span>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-geo-alt-fill text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Location</small>
+                                    <span class="fw-semibold">Cambodia</span>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-mortarboard-fill text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Education</small>
+                                    <span class="fw-semibold">Web Development Student</span>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center">
+                                <i class="bi bi-translate text-primary me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Languages</small>
+                                    <span class="fw-semibold">Khmer & English</span>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
                 </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 2./ Skills -->
+    <section class="container shadow-lg bg-primary-subtle py-5 bg-gradient" id="skills">
+        <h2 class="text-center fw-bold mb-5 skills">My Skills</h2>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 bg-primary bg-gradient text-white text-center py-4">
+                    <div class="card-body">
+                        <i class="bi bi-laptop fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Frontend Development</h5>
+                        <p class="card-text small">HTML5, CSS3, JavaScript, Bootstrap 5, Responsive Design</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 bg-primary bg-gradient text-white text-center py-4">
+                    <div class="card-body">
+                        <i class="bi bi-braces fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Programming</h5>
+                        <p class="card-text small">Python, Basic API Development</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 bg-primary bg-gradient text-white text-center py-4">
+                    <div class="card-body">
+                        <i class="bi bi-tools fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Other Skills</h5>
+                        <p class="card-text small">Git & GitHub, UI/UX Design, Database Basics, SASS/SCSS</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Progress bars -->
+        <div class="row mt-5">
+            <div class="col-lg-8 mx-auto">
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>HTML</span><span>90%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="HTML" aria-valuenow="90" aria-valuemin="0"
+                    aria-valuemax="100">
+                    <div class="progress-bar bg-success" style="width: 90%"></div>
+                </div>
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>CSS</span><span>88%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="CSS" aria-valuenow="88" aria-valuemin="0"
+                    aria-valuemax="100">
+                    <div class="progress-bar bg-success" style="width: 88%"></div>
+                </div>
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>SASS/SCSS</span><span>88%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="SASS/SCSS" aria-valuenow="88"
+                    aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-info" style="width: 88%"></div>
+                </div>
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>Bootstrap</span><span>85%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="Bootstrap" ariavaluenow="85" aria-valuemin="0"
+                    aria-valuemax="100">
+                    <div class="progress-bar bg-primary" style="width: 85%"></div>
+                </div>
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>JavaScript</span><span>70%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="JavaScript" aria-valuenow="70"
+                    aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-danger" style="width: 70%"></div>
+                </div>
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>Python</span><span>70%</span></p>
+                <div class="progress mb-3" role="progressbar" aria-label="Python" aria-valuenow="70" aria-valuemin="0"
+                    aria-valuemax="100">
+                    <div class="progress-bar bg-danger" style="width: 70%"></div>
+                </div>
+
+                <p class="fw-bold mb-1 d-flex justify-content-between"><span>Git & GitHub</span><span>75%</span>
+                </p>
+                <div class="progress mb-3" role="progressbar" aria-label="Git and GitHub" aria-valuenow="75"
+                    aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-warning" style="width: 75%"></div>
+                </div>
+
             </div>
         </div>
     </section>
 
+    <!-- 3./ Projects -->
+    <section class="container py-5 shadow-lg" id="projects">
+        <h2 class="text-center fw-bold mb-5 projects">My Projects</h2>
+        <div class="row g-4">
 
+            <div class="col-md-4">
+                <div class="card h-100 ">
+                    <img src="images/project-1.png" class="card-img-top" alt="Personal Portfolio Website">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Personal Portfolio Website</h5>
+                        <p class="card-text">A responsive personal portfolio website created using HTML, CSS,
+                            JavaScript, and Bootstrap.</p>
+                        <span class="badge bg-primary me-1">HTML</span>
+                        <span class="badge bg-success me-1">CSS</span>
+                        <span class="badge bg-danger">Bootstrap</span>
+                    </div>
+                    <div class="card-footer bg-white border-1 d-flex gap-2">
+                        <a href="#" class="btn btn-primary btn-sm fw-bold">View Project</a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm fw-bold"><i class="bi bi-github"></i>
+                            GitHub</a>
+                    </div>
+                </div>
+            </div>
 
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="images/project-2.png" class="card-img-top" alt="Food Delivery UI">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Food Delivery UI</h5>
+                        <p class="card-text">A modern and responsive Food Delivery application UI designed with a
+                            focus on user experience and clean visual design.</p>
+                        <span class="badge bg-primary me-1">Figma</span>
+                        <span class="badge bg-success">UI/UX Design</span>
+                    </div>
+                    <div class="card-footer bg-white border-1 d-flex gap-2">
+                        <a href="#" class="btn btn-primary btn-sm fw-bold">View Project</a>
+                    </div>
+                </div>
+            </div>
 
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="images/project-3.png" class="card-img-top" alt="Python Application">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Python Application</h5>
+                        <p class="card-text">A simple Python application created to practice programming logic and
+                            problem-solving skills.</p>
+                        <span class="badge bg-primary">Python</span>
+                    </div>
+                    <div class="card-footer bg-white border-1 d-flex gap-2 ">
+                        <a href="#" class="btn btn-primary btn-sm fw-bold">View Project</a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm"><i class="bi bi-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
 
+        </div>
+    </section>
 
+    <!-- 4./ Education & Experience -->
+    <section class="container shadow-lg py-5" id="education">
+        <h2 class="text-center fw-bold mb-5 education">Education & Experience</h2>
+        <div class="row g-4 ">
 
+            <div class="col-md-6 ">
+                <div class="card h-100 p-4 bg-primary">
+                    <i class="bi bi-mortarboard-fill fs-2 text-white mb-2"></i>
+                    <h5 class="fw-bold text-white border-bottom border-white pb-2">Web Development Student</h5>
+                    <p class="mb-2 text-white">Education</p>
 
+                    <p class="text-white">Currently learning:</p>
+                    <div>
+                        <span class="badge bg-dark me-1 mb-1">HTML5</span>
+                        <span class="badge bg-dark me-1 mb-1">CSS3</span>
+                        <span class="badge bg-dark me-1 mb-1">JavaScript</span>
+                        <span class="badge bg-dark me-1 mb-1">Bootstrap</span>
+                        <span class="badge bg-dark me-1 mb-1">Python</span>
+                        <span class="badge bg-dark me-1 mb-1">Git & GitHub</span>
+                        <span class="badge bg-dark me-1 mb-1">Database</span>
+                        <span class="badge bg-dark mb-1">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
 
+            <div class="col-md-6">
+                <div class="card h-100 p-4 bg-primary">
+                    <i class="bi bi-briefcase-fill fs-2 text-white mb-2"></i>
+                    <h5 class="fw-bold text-white border-bottom border-white pb-2">Student Projects</h5>
+                    <p class="text-white mb-2">Experience</p>
+                    <p class="text-white">Worked on different practice projects including:</p>
+                    <ul class="list-unstyled text-white">
+                        <li><i class="bi bi-check-circle-fill  me-2"></i>Personal Portfolio Website</li>
+                        <li><i class="bi bi-check-circle-fill  me-2"></i>Food Delivery UI Design</li>
+                        <li><i class="bi bi-check-circle-fill  me-2"></i>Bootstrap Landing Pages</li>
+                        <li><i class="bi bi-check-circle-fill  me-2"></i>Python Applications</li>
+                        <li><i class="bi bi-check-circle-fill  me-2"></i>GitHub Projects</li>
+                    </ul>
+                </div>
+            </div>
 
+        </div>
+    </section>
+
+    <!-- 5./ Contact -->
+    <section class="container py-5 shadow-lg" id="contact">
+        <h2 class="text-center fw-bold mb-5 contact">Contact Me</h2>
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+                <h5 class="fw-bold mb-3">Contact Information</h5>
+                <p><i class="bi bi-envelope-fill text-primary me-2"></i>sreymai.loeurnnovember8@gmail.com</p>
+                <p><i class="bi bi-telephone-fill text-primary me-2"></i>+855 66416039</p>
+                <p><i class="bi bi-geo-alt-fill text-primary me-2"></i>Cambodia</p>
+
+                <h5 class="fw-bold mt-4 mb-3">Follow Me</h5>
+                <a href="#" class="btn btn-primary btn-sm rounded-circle me-2"><i class="bi bi-github"></i></a>
+                <a href="#" class="btn btn-primary btn-sm rounded-circle me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-primary btn-sm rounded-circle me-2"><i class="bi bi-telegram"></i></a>
+                <a href="#" class="btn btn-primary btn-sm rounded-circle"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+            <div class="col-lg-7">
+                <form class="needs-validation" novalidate id="contactForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6./ Footer -->
+    <footer class="bg-primary bg-gradient text-white text-center py-4">
+        <p class="fw-bold mb-1">Sreymai Loeurn | Web Developer Student</p>
+        <div class="mb-2">
+            <a href="#" class="text-white me-3"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-telegram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+        </div>
+        <p class="small mb-1">Built with heart using HTML, CSS, and Bootstrap 5</p>
+        <p class="small mb-0">© 2026 Sreymai Loeurn. All Rights Reserved.</p>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>

@@ -1,4 +1,95 @@
 .image-icon {
     width: 50px;
-    height: 50px;
+}
+.navbar-nav 
+.nav-link:hover {
+      color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+}
+.text-start:hover {
+    height: auto;
+    width: 450px;
+    padding: 5px;
+
+    text-align: start;
+    background-color: navy !important;
+    border-radius: 8px;
+
+}
+
+.text-start:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+}
+.card-name:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+}
+.card-title:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+      padding: 5px;
+}
+.card-title {
+    transition: all 0.3s ease-in-out;
+    padding: 5px;
+}
+.skills:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+      padding: 5px;
+}
+.skills-title {
+    transition: all 0.3s ease-in-out;
+    padding: 5px;
+}
+.projects:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+      padding: 5px;
+}
+.projects {
+    transition: all 0.3s ease-in-out;
+    padding: 5px;
+}
+.education:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+      padding: 5px;
+}
+.education {
+    transition: all 0.3s ease-in-out;
+    padding: 5px;
+}
+.contact:hover {
+    color: whitesmoke !important; 
+      background-color: navy !important;
+      border-radius: 8px;
+      padding: 5px;
+}
+.contact {
+    transition: all 0.3s ease-in-out;
+    padding: 5px;
+}
+@media (max-width: 768px) {
+    .card-title {
+        font-size: 1.5rem;
+    }
+}
+@media (max-width: 576px) {
+    .card-title {
+        font-size: 1.2rem;
+    }
+}
+@media (max-width: 400px) {
+    .card-title {
+        font-size: 1rem;
+    }
 }
